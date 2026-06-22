@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NayePankh Foundation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="logo" href="#home">??? NayePankh Foundation</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
+        <span class="sr-only">Menu</span>
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul id="primary-navigation" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#donate">Donate</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Give Hope To The Homeless</h1>
+        <p>Together we can provide food, shelter, healthcare, and education to those who need it most.</p>
+        <a href="#donate" class="btn">Donate Now ??</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="section-title">
+        <h2>About Us</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1000&q=80" alt="Volunteers helping people">
+        </div>
+        <div class="about-text">
+          <h3>NayePankh Foundation</h3>
+          <p>NayePankh Foundation works tirelessly to support homeless individuals and struggling families by providing food, shelter, healthcare, and opportunities for a brighter future.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="mission">
+      <div class="section-title">
+        <h2>Our Mission</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>?? Food Support</h3>
+          <p>Daily meals for people in need.</p>
+        </article>
+        <article class="card">
+          <h3>?? Shelter</h3>
+          <p>Safe accommodation support.</p>
+        </article>
+        <article class="card">
+          <h3>?? Education</h3>
+          <p>Learning opportunities for children.</p>
+        </article>
+        <article class="card">
+          <h3>?? Healthcare</h3>
+          <p>Free medical support and camps.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="impact" class="impact">
+      <div class="section-title">
+        <h2>Our Impact</h2>
+      </div>
+      <div class="impact-box">
+        <div class="impact-item">
+          <h3>15,000+</h3>
+          <p>Meals Served</p>
+        </div>
+        <div class="impact-item">
+          <h3>2,500+</h3>
+          <p>Lives Changed</p>
+        </div>
+        <div class="impact-item">
+          <h3>500+</h3>
+          <p>Volunteers</p>
+        </div>
+        <div class="impact-item">
+          <h3>120+</h3>
+          <p>Events</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="donate" class="donate">
+      <div class="section-title">
+        <h2>Choose Your Contribution</h2>
+      </div>
+      <div class="donation-cards">
+        <article class="donation-card">
+          <h3>?100</h3>
+          <p>Feed One Person</p>
+          <button type="button" data-action="donate">Donate</button>
+        </article>
+        <article class="donation-card">
+          <h3>?500</h3>
+          <p>Support A Family</p>
+          <button type="button" data-action="donate">Donate</button>
+        </article>
+        <article class="donation-card">
+          <h3>?1000</h3>
+          <p>Shelter Support</p>
+          <button type="button" data-action="donate">Donate</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="volunteer">
+      <div class="section-title">
+        <h2>Become A Volunteer</h2>
+      </div>
+      <p>Join us and make a difference.</p>
+      <button type="button" data-action="volunteer">Join Now</button>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="section-title">
+        <h2>Contact Us</h2>
+      </div>
+      <form id="contact-form">
+        <label>
+          <span class="sr-only">Name</span>
+          <input type="text" name="name" placeholder="Your Name" required>
+        </label>
+        <label>
+          <span class="sr-only">Email</span>
+          <input type="email" name="email" placeholder="Your Email" required>
+        </label>
+        <label>
+          <span class="sr-only">Message</span>
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </label>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <h3>NayePankh Foundation</h3>
+      <p>Together we can change lives ??</p>
+    </div>
+    <div class="socials" aria-label="Social links">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
